@@ -1,5 +1,5 @@
 {
- "key": "4414bede",
+ "key": "dc96803d",
  "stars": 0,
  "contributions": 16,
  "repos": 7,
@@ -113,9 +113,13 @@
    {
     "c": 4,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,

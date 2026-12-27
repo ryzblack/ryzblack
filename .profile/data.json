@@ -1,30 +1,10 @@
 {
- "key": "9da1f5a",
+ "key": "4bc836aa",
  "stars": 0,
- "contributions": 16,
- "repos": 7,
+ "contributions": 15,
+ "repos": 6,
  "followers": 0,
  "languages": [
-  [
-   "C++",
-   1602939
-  ],
-  [
-   "QML",
-   703298
-  ],
-  [
-   "Rust",
-   416901
-  ],
-  [
-   "GLSL",
-   60329
-  ],
-  [
-   "CMake",
-   35932
-  ],
   [
    "JavaScript",
    20961
@@ -32,6 +12,10 @@
   [
    "HTML",
    15588
+  ],
+  [
+   "CSS",
+   14760
   ]
  ],
  "days": [
@@ -161,15 +145,6 @@
    "url": "https://github.com/ryzblack/Throne",
    "text": "Cross-platform GUI proxy utility (Empowered by sing-box)",
    "fork": true,
-   "stars": 0,
-   "language": "C++",
-   "topics": []
-  },
-  {
-   "name": "swiftify",
-   "url": "https://github.com/ryzblack/swiftify",
-   "text": "A Spotify and Youtube player for the desktop, built with Qt Quick and a Rust core around librespot",
-   "fork": false,
    "stars": 0,
    "language": "C++",
    "topics": []
